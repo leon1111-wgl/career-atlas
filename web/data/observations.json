@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-04T07:56:08+00:00",
+  "attemptedAt": "2026-12-04T20:51:06+00:00",
   "sources": {
     "bls": {
       "id": "bls",
@@ -14475,7 +14475,7 @@
           }
         }
       },
-      "attemptedAt": "2026-12-04T07:56:08+00:00",
+      "attemptedAt": "2026-12-04T20:51:06+00:00",
       "error": "curl: (22) The requested URL returned error: 403",
       "unit": "美元/年；就业人数",
       "frequency": "年度"
@@ -14485,8 +14485,8 @@
       "title": "国家统计局：城镇单位行业工资",
       "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
       "status": "ok",
-      "attemptedAt": "2026-12-04T07:56:08+00:00",
-      "lastSuccess": "2026-12-04T07:56:08+00:00",
+      "attemptedAt": "2026-12-04T20:51:06+00:00",
+      "lastSuccess": "2026-12-04T20:51:06+00:00",
       "sha256": "4ce7e6bf8fe69d52babb53f26ae55359b100f47c977c523ccf9ec630e41cf20a",
       "unit": "人民币/年",
       "frequency": "年度",
@@ -14776,8 +14776,8 @@
       "title": "国家统计局最新发布",
       "url": "https://www.stats.gov.cn/sj/zxfb/",
       "status": "ok",
-      "attemptedAt": "2026-12-04T07:56:08+00:00",
-      "lastSuccess": "2026-12-04T07:56:08+00:00",
+      "attemptedAt": "2026-12-04T20:51:06+00:00",
+      "lastSuccess": "2026-12-04T20:51:06+00:00",
       "sha256": "2b228313357a2612f8e85cffc7a12e483ce97eff59d65a26314e86956cd8ee00",
       "unit": "",
       "frequency": "按官方发布",
@@ -14864,8 +14864,8 @@
       "title": "世界银行：实际 GDP 增长",
       "url": "https://api.worldbank.org/v2/country/CHN;USA/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2014:2026&per_page=500",
       "status": "ok",
-      "attemptedAt": "2026-12-04T07:56:08+00:00",
-      "lastSuccess": "2026-12-04T07:56:08+00:00",
+      "attemptedAt": "2026-12-04T20:51:06+00:00",
+      "lastSuccess": "2026-12-04T20:51:06+00:00",
       "sha256": "355563feb037eafc6cbb8ca7c54cfae9eebf098110265eacb50e76ec5fe272a7",
       "unit": "%",
       "frequency": "年度",
@@ -14977,8 +14977,8 @@
       "title": "世界银行：居民消费价格涨幅",
       "url": "https://api.worldbank.org/v2/country/CHN;USA/indicator/FP.CPI.TOTL.ZG?format=json&date=2014:2026&per_page=500",
       "status": "ok",
-      "attemptedAt": "2026-12-04T07:56:08+00:00",
-      "lastSuccess": "2026-12-04T07:56:08+00:00",
+      "attemptedAt": "2026-12-04T20:51:06+00:00",
+      "lastSuccess": "2026-12-04T20:51:06+00:00",
       "sha256": "3f76d3f9648ad181cc0de07d33f0700640d72776434c999fc05c8c5a10313b7c",
       "unit": "%",
       "frequency": "年度",
@@ -15086,8 +15086,8 @@
       "title": "世界银行：制造业增加值占 GDP",
       "url": "https://api.worldbank.org/v2/country/CHN;USA/indicator/NV.IND.MANF.ZS?format=json&date=2014:2026&per_page=500",
       "status": "ok",
-      "attemptedAt": "2026-12-04T07:56:08+00:00",
-      "lastSuccess": "2026-12-04T07:56:08+00:00",
+      "attemptedAt": "2026-12-04T20:51:06+00:00",
+      "lastSuccess": "2026-12-04T20:51:06+00:00",
       "sha256": "5b491f975f3d2cb0e5b559071907f350dc23e1cd4f42312fd34c8878be942352",
       "unit": "%",
       "frequency": "年度",
@@ -15183,8 +15183,8 @@
       "title": "世界银行：失业率（ILO 模型估计）",
       "url": "https://api.worldbank.org/v2/country/CHN;USA/indicator/SL.UEM.TOTL.ZS?format=json&date=2014:2026&per_page=500",
       "status": "ok",
-      "attemptedAt": "2026-12-04T07:56:08+00:00",
-      "lastSuccess": "2026-12-04T07:56:08+00:00",
+      "attemptedAt": "2026-12-04T20:51:06+00:00",
+      "lastSuccess": "2026-12-04T20:51:06+00:00",
       "sha256": "5a9089acf9e2fc34f1055dc87a5352d9064d6f8c70b474872d7f93321067f14b",
       "unit": "%",
       "frequency": "年度",
@@ -15296,9 +15296,9 @@
       "title": "FRED / BLS：美国失业率（季调）",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&cosd=2014-01-01",
       "status": "ok",
-      "attemptedAt": "2026-12-04T07:56:08+00:00",
-      "lastSuccess": "2026-12-04T07:56:08+00:00",
-      "sha256": "51413ce21eed4aaff16eac13ad94879bd66f2555d38e1cf1901740d9ec11ed52",
+      "attemptedAt": "2026-12-04T20:51:06+00:00",
+      "lastSuccess": "2026-12-04T20:51:06+00:00",
+      "sha256": "741c158429b8edd56039dd913ce85de7b3f5c0457f1821882d4c1458919c22d6",
       "unit": "%",
       "frequency": "月度",
       "value": [
@@ -15913,6 +15913,10 @@
         {
           "date": "2026-10-01",
           "value": 4.1
+        },
+        {
+          "date": "2026-11-01",
+          "value": 4.0
         }
       ]
     },
@@ -15921,9 +15925,9 @@
       "title": "FRED / BLS：美国信息业就业（季调）",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=USINFO&cosd=2014-01-01",
       "status": "ok",
-      "attemptedAt": "2026-12-04T07:56:08+00:00",
-      "lastSuccess": "2026-12-04T07:56:08+00:00",
-      "sha256": "5ad0854b43334e4722221a0bec2128d5f5c0ec380743131f55a4ebb7d0f4af43",
+      "attemptedAt": "2026-12-04T20:51:06+00:00",
+      "lastSuccess": "2026-12-04T20:51:06+00:00",
+      "sha256": "bc4e12727cf8ef18fdca9f72c5f893e52c93620d48f959dfd7d288363b1d2a43",
       "unit": "千人",
       "frequency": "月度",
       "value": [
@@ -16537,11 +16541,15 @@
         },
         {
           "date": "2026-09-01",
-          "value": 2735.0
+          "value": 2736.0
         },
         {
           "date": "2026-10-01",
-          "value": 2734.0
+          "value": 2738.0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 2739.0
         }
       ]
     },
@@ -16550,9 +16558,9 @@
       "title": "FRED / BLS：美国非农就业（季调）",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS&cosd=2014-01-01",
       "status": "ok",
-      "attemptedAt": "2026-12-04T07:56:08+00:00",
-      "lastSuccess": "2026-12-04T07:56:08+00:00",
-      "sha256": "af42699ea1a28f008112b280eb76a6beec55ef35804c6bcf695d8c21dbe56196",
+      "attemptedAt": "2026-12-04T20:51:06+00:00",
+      "lastSuccess": "2026-12-04T20:51:06+00:00",
+      "sha256": "ad75e136694761712a3e108ad9c9008299a5f43554b436fdb77ae4b603bb8c3d",
       "unit": "千人",
       "frequency": "月度",
       "value": [
@@ -17166,11 +17174,15 @@
         },
         {
           "date": "2026-09-01",
-          "value": 159128.0
+          "value": 159071.0
         },
         {
           "date": "2026-10-01",
-          "value": 159293.0
+          "value": 159215.0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 159209.0
         }
       ]
     },
@@ -17179,9 +17191,9 @@
       "title": "FRED / BLS：美国制造业就业（季调）",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MANEMP&cosd=2014-01-01",
       "status": "ok",
-      "attemptedAt": "2026-12-04T07:56:08+00:00",
-      "lastSuccess": "2026-12-04T07:56:08+00:00",
-      "sha256": "47b2fa777a39a9426cac3816dad1a1796c847f9134f26eb3e8227ba042c79abb",
+      "attemptedAt": "2026-12-04T20:51:06+00:00",
+      "lastSuccess": "2026-12-04T20:51:06+00:00",
+      "sha256": "129c602f465c8d04ae5b6011778157fd0c1d71a688ddf582231a193a0a040641",
       "unit": "千人",
       "frequency": "月度",
       "value": [
@@ -17795,11 +17807,15 @@
         },
         {
           "date": "2026-09-01",
-          "value": 12662.0
+          "value": 12664.0
         },
         {
           "date": "2026-10-01",
-          "value": 12681.0
+          "value": 12684.0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 12697.0
         }
       ]
     },
@@ -17808,9 +17824,9 @@
       "title": "FRED / BLS：美国金融活动就业（季调）",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=USFIRE&cosd=2014-01-01",
       "status": "ok",
-      "attemptedAt": "2026-12-04T07:56:08+00:00",
-      "lastSuccess": "2026-12-04T07:56:08+00:00",
-      "sha256": "2c15f042e014c9f9c2f3e1e9f7a4b81b42ef7318c2da9b8fea4e4de3c47a46ac",
+      "attemptedAt": "2026-12-04T20:51:06+00:00",
+      "lastSuccess": "2026-12-04T20:51:06+00:00",
+      "sha256": "7f4fd803fbbabd4324c0304b7969b4ed627174dc15fcf63dcc304fa80b846bc9",
       "unit": "千人",
       "frequency": "月度",
       "value": [
@@ -18424,11 +18440,15 @@
         },
         {
           "date": "2026-09-01",
-          "value": 9078.0
+          "value": 9079.0
         },
         {
           "date": "2026-10-01",
-          "value": 9085.0
+          "value": 9087.0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 9082.0
         }
       ]
     },
@@ -18437,9 +18457,9 @@
       "title": "FRED / BLS：美国专业与商业服务就业（季调）",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=USPBS&cosd=2014-01-01",
       "status": "ok",
-      "attemptedAt": "2026-12-04T07:56:08+00:00",
-      "lastSuccess": "2026-12-04T07:56:08+00:00",
-      "sha256": "eb59dfc814b613032cd27160e32296163dbc0a60dff5777f5a1f379e9e30297d",
+      "attemptedAt": "2026-12-04T20:51:06+00:00",
+      "lastSuccess": "2026-12-04T20:51:06+00:00",
+      "sha256": "79b7529bf8f959027b2c785fe9d594149c630386dc835606d30228e4f2dd8b3b",
       "unit": "千人",
       "frequency": "月度",
       "value": [
@@ -19053,11 +19073,15 @@
         },
         {
           "date": "2026-09-01",
-          "value": 22534.0
+          "value": 22514.0
         },
         {
           "date": "2026-10-01",
-          "value": 22604.0
+          "value": 22571.0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 22588.0
         }
       ]
     },
@@ -19066,9 +19090,9 @@
       "title": "FRED / BLS：美国教育与卫生服务就业（季调）",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=USEHS&cosd=2014-01-01",
       "status": "ok",
-      "attemptedAt": "2026-12-04T07:56:08+00:00",
-      "lastSuccess": "2026-12-04T07:56:08+00:00",
-      "sha256": "587956720b3cfae167929ed77a90e5d459e46ca429f5094c6dda86dfef9d0632",
+      "attemptedAt": "2026-12-04T20:51:06+00:00",
+      "lastSuccess": "2026-12-04T20:51:06+00:00",
+      "sha256": "43bff802c59912fa1648979599ad85b9947bc882078d93c25805b8045d0db232",
       "unit": "千人",
       "frequency": "月度",
       "value": [
@@ -19682,11 +19706,15 @@
         },
         {
           "date": "2026-09-01",
-          "value": 28005.0
+          "value": 27995.0
         },
         {
           "date": "2026-10-01",
-          "value": 28058.0
+          "value": 28047.0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 28071.0
         }
       ]
     },
@@ -19695,9 +19723,9 @@
       "title": "FRED / BLS：美国休闲与酒店就业（季调）",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=USLAH&cosd=2014-01-01",
       "status": "ok",
-      "attemptedAt": "2026-12-04T07:56:08+00:00",
-      "lastSuccess": "2026-12-04T07:56:08+00:00",
-      "sha256": "1b55cbdc0840069d85849f889de2f3f1d91540b748ad9f4f9ea96127c5e2be9a",
+      "attemptedAt": "2026-12-04T20:51:06+00:00",
+      "lastSuccess": "2026-12-04T20:51:06+00:00",
+      "sha256": "915ffc47839296a63bfe0333310b549ec2359edbedff2a5fd4de9aaa3869d624",
       "unit": "千人",
       "frequency": "月度",
       "value": [
@@ -20311,11 +20339,15 @@
         },
         {
           "date": "2026-09-01",
-          "value": 16977.0
+          "value": 16964.0
         },
         {
           "date": "2026-10-01",
-          "value": 16964.0
+          "value": 16953.0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 16922.0
         }
       ]
     },
@@ -20324,9 +20356,9 @@
       "title": "FRED / BLS：美国政府就业（季调）",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=USGOVT&cosd=2014-01-01",
       "status": "ok",
-      "attemptedAt": "2026-12-04T07:56:08+00:00",
-      "lastSuccess": "2026-12-04T07:56:08+00:00",
-      "sha256": "44ea4634b96f5e7dc0ad6ebce2b8004f645b8eab1eea855b7e9c955390feddc1",
+      "attemptedAt": "2026-12-04T20:51:06+00:00",
+      "lastSuccess": "2026-12-04T20:51:06+00:00",
+      "sha256": "df0c9ccb27e049b9ee1bd71004d713b5866eaa9d0bf7ba7c4a5011e19a79d33a",
       "unit": "千人",
       "frequency": "月度",
       "value": [
@@ -20944,7 +20976,11 @@
         },
         {
           "date": "2026-10-01",
-          "value": 23332.0
+          "value": 23329.0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 23317.0
         }
       ]
     },
@@ -20953,9 +20989,9 @@
       "title": "FRED / BLS：美国建筑业就业（季调）",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=USCONS&cosd=2014-01-01",
       "status": "ok",
-      "attemptedAt": "2026-12-04T07:56:08+00:00",
-      "lastSuccess": "2026-12-04T07:56:08+00:00",
-      "sha256": "9049a1a39000362ed87ea29c4fbfd60623f8d72fcaee5267924aa3772c223a49",
+      "attemptedAt": "2026-12-04T20:51:06+00:00",
+      "lastSuccess": "2026-12-04T20:51:06+00:00",
+      "sha256": "f8c9f651a1d51c4becde3763f26ee290c7e206dfecf8f07478914339c8d6a925",
       "unit": "千人",
       "frequency": "月度",
       "value": [
@@ -21569,11 +21605,15 @@
         },
         {
           "date": "2026-09-01",
-          "value": 8370.0
+          "value": 8368.0
         },
         {
           "date": "2026-10-01",
-          "value": 8367.0
+          "value": 8364.0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 8372.0
         }
       ]
     },
@@ -21802,21 +21842,14 @@
           }
         ]
       },
-      "attemptedAt": "2026-12-04T07:56:08+00:00",
-      "sha256": "c2bc08b9ce1f5a9ee1a3242c39ccdf4424903396e094c4bb990406fee2c709ae",
+      "attemptedAt": "2026-12-04T20:51:06+00:00",
+      "sha256": "c7ec2ae73eb5f0da5b9b052cdc20a8cdd40c72bb487d69284b76badc2ce7142f",
       "refreshedIndicators": [
         "cpi",
         "gdp",
         "industrial",
         "retail",
         "unemployment"
-      ],
-      "error": "1 official article requests failed or unsupported; retained previous periods",
-      "requestErrors": [
-        {
-          "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html",
-          "error": "curl: (52) Empty reply from server"
-        }
       ]
     }
   }
